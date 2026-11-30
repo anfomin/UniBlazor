@@ -125,7 +125,7 @@ public class CssStyle
 	/// <param name="when">The condition in which the CSS style is added.</param>
 	/// <returns></returns>
 	public CssStyle Add(string prop, string? value, bool when)
-		=> when ? Add(value) : this;
+		=> when ? Add(prop, value) : this;
 
 	/// <summary>
 	/// Adds a conditional CSS style property and value to the builder with a semicolon separator.
@@ -135,7 +135,7 @@ public class CssStyle
 	/// <param name="when">The nullable condition in which the CSS style is added.</param>
 	/// <returns></returns>
 	public CssStyle Add(string prop, string? value, bool? when)
-		=> when == true ? Add(value) : this;
+		=> when == true ? Add(prop, value) : this;
 
 	/// <summary>
 	/// Adds a conditional CSS style property and value to the builder with a semicolon separator.
